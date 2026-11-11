@@ -23,6 +23,17 @@
           }
         },
         {
+          "type": "python",
+          "style": "plain",
+          "foreground": "#ffde57",
+          "template": " [\ue73c {{ .Venv }}{{ if .Full }} {{ .Full }}{{ end }}] ",
+          "options": {
+            "display_mode": "environment",
+            "fetch_virtual_env": true,
+            "home_enabled": true
+          }
+        },
+        {
           "type": "git",
           "style": "plain",
           "foreground": "#931fa3",
