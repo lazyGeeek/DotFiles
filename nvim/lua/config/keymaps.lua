@@ -45,7 +45,9 @@ vim.keymap.set("n", "<leader>tf", "<cmd>tabnew<CR>", { desc = "Open current tab 
 -- Window split
 -- Switch panels with Ctrl+w then h/j/k/l (left/down/up/right), w (next), or p (previous).
 vim.keymap.set("n", "<leader>sv", "<C-w>v", { desc = "Split window verticaly" })
-vim.keymap.set("n", "<leader>sh", "<C-w>s", { desc = "Split window horiz:ontaly" })
+vim.keymap.set("n", "<leader>sh", "<C-w>s", { desc = "Split window horizontaly" })
+vim.keymap.set("n", "<leader>sn", "<C-w>w", { desc = "Switch to next split" })
+vim.keymap.set("n", "<leader>sp", "<C-w>p", { desc = "Switch to previous split" })
 vim.keymap.set("n", "<leader>se", "<C-w>=", { desc = "Make split equal size" })
 vim.keymap.set("n", "<leader>sc", "<cmd>close<CR>", { desc = "Close current split" })
 
